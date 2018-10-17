@@ -11,6 +11,7 @@ __1st Sprint__ 15/10/18 - 21/10/18
   * Create socket server - [@booknap](https://github.com/booknap)
   * User model and Message model - [@patompong](https://github.com/patompong995)
   * Lnading page - [@first529](https://github.com/First529)
+
 __2nd Sprint__
 
 __3rd Sprint__
