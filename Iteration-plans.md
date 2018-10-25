@@ -1,6 +1,6 @@
 _**Each sprint last 7 days**_
 
-__1st Sprint__ 15/10/18 - 21/10/18
+__1st Sprint__ _15/10/18_ - _21/10/18_
 * __Goals:__ Implement simple features that chat app could do.
 * __Milestones:__
   * Create shared git repositories
@@ -12,7 +12,7 @@ __1st Sprint__ 15/10/18 - 21/10/18
   * User model and Message model - [@patompong](https://github.com/patompong995)
   * Landing page - [@first529](https://github.com/First529)
 
-__2nd Sprint__ 22/10/18 - 28/10/18
+__2nd Sprint__ _22/10/18_ - _28/10/18_
 * __Goals:__ Improve public chat room feature
 * __Milestones:__
 * __Tasks:__
