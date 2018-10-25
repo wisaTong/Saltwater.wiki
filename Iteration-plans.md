@@ -13,7 +13,7 @@ __1st Sprint__ 15/10/18 - 21/10/18
   * Landing page - [@first529](https://github.com/First529)
 
 __2nd Sprint__ 22/10/18 - 28/10/18
-* __Goals:__
+* __Goals:__ Improve public chat room feature
 * __Milestones:__
 * __Tasks:__
   * JSON utilities - [@wisatong](https://github.com/wisaTong)
