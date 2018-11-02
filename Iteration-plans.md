@@ -36,5 +36,6 @@ __3rd Sprint__ _29/10/18_ - _4/11/18_
   * Create delete chat room API - [@patompong](https://github.com/patompong995)
   * Login page - [@first529](https://github.com/First529)
   * Tweaking public chat room component - [@first529](https://github.com/First529)
+
 __4th Sprint__
 
