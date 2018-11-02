@@ -25,7 +25,16 @@ __2nd Sprint__ _22/10/18_ - _28/10/18_
   * Message bubble component - [@first529](https://github.com/First529)
   * Landing page tweaks - [@first529](https://github.com/First529)
 
-__3rd Sprint__
-
+__3rd Sprint__ _29/10/18_ - _4/11/18_
+* __Goals:__ Private chat room feature
+* __Milestones:__
+* __Tasks:__
+  * Generate uuid - [@wisatong](https://github.com/wisaTong)
+  * Mock data - [@booknap](https://github.com/booknap)
+  * Private chat room - [@booknap](https://github.com/booknap)
+  * Create new chat room API - [@patompong](https://github.com/patompong995)
+  * Create delete chat room API - [@patompong](https://github.com/patompong995)
+  * Login page - [@first529](https://github.com/First529)
+  * Tweaking public chat room component - [@first529](https://github.com/First529)
 __4th Sprint__
 
