@@ -49,6 +49,21 @@ __4th Sprint__ _5/11/18_ - _11/11/18_
 * __Task:__
   * Write custom Exceptions - [@first529](https://github.com/First529)
   * Improve models for more compatibility with front-end - [@first529](https://github.com/First529)
-  * Connect with FIrebase real-time database - [@patompong](https://github.com/patompong995)
+  * Connect with Firebase real-time database - [@patompong](https://github.com/patompong995)
   * Integrate front-end with back-end - [@booknap](https://github.com/booknap)
   * Write missing tests for existing code - [@wisatong](https://github.com/wisaTong)
+##
+__5th Sprint__ _12/11/18_ - _18/11/18_
+* __Goals:__ Make up for task that is not done from last week
+* __Milestones:__
+  * Finish left over tasks
+  * More tests for existing code
+  * Able to send message to different chat room
+* __Tasks:__
+  * Adjust scroll bar style - [@first529](https://github.com/First529)
+  * Auto bottom scroll - [@first529](https://github.com/First529)
+  * Write test for custom Exceptions - [@first529](https://github.com/First529)
+  * UserActor dispatch message correctly - [@booknap](https://github.com/booknap)
+* **_Late Tasks:_**
+  * Integrate front-end with back-end - [@booknap](https://github.com/booknap)
+  * Connect with Firebase real-time database - [@patompong](https://github.com/patompong995)
